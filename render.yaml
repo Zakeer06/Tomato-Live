@@ -107,4 +107,4 @@ services:
 databases:
   - name: tomato-live-db
     plan: starter
-    user: postgres
+    
